@@ -181,86 +181,106 @@ const ALL_ARTICLES = [
     slug: "boi-canh-thi-truong-va-co-hoi-tai-dinh-vi",
     category: "rebrand",
     cover: "2.1",
-    title: "Bối cảnh thị trường: Xu hướng đổi mới không gian cửa hàng và cơ hội tái định vị",
-    summary: "Phân tích sự chuyển dịch trải nghiệm mua sắm ngành bánh, xu hướng thiết kế tối giản, nền tảng thương hiệu và thách thức cạnh tranh.",
+    title: "Xu hướng đổi mới không gian cửa hàng và cơ hội tái định vị Fresh Garden",
+    summary: "Đổi mới không gian bán lẻ mở ra cơ hội tái định vị mạnh mẽ, nâng cao trải nghiệm mua sắm và ghi dấu ấn khác biệt tại điểm bán.",
     blocks: [
+      {
+        type: "p",
+        text: "Trong bối cảnh thị trường bánh ngày càng cạnh tranh khốc liệt, chất lượng sản phẩm không còn là yếu tố duy nhất quyết định sự lựa chọn của người tiêu dùng. Việc đổi mới không gian bán lẻ đang mở ra cơ hội tái định vị Fresh Garden mạnh mẽ, giúp thương hiệu nâng cao trải nghiệm mua sắm và ghi dấu ấn khác biệt tại điểm bán."
+      },
       { type: "h2", text: "1. Thị trường bánh và sự thay đổi trong trải nghiệm mua sắm" },
       {
         type: "p",
-        text: "Thị trường bánh ngày càng đa dạng với sự tham gia của nhiều thương hiệu và mô hình kinh doanh khác nhau. Bên cạnh chất lượng, hương vị và giá thành sản phẩm, trải nghiệm mua sắm tại điểm bán cũng trở thành yếu tố đáng chú ý trong quá trình khách hàng lựa chọn và đánh giá thương hiệu."
+        text: "Thị trường bánh hiện nay ngày càng đa dạng với sự tham gia của nhiều thương hiệu và mô hình kinh doanh mới. Bên cạnh chất lượng, hương vị và giá thành, trải nghiệm khách hàng tại điểm bán đã trở thành yếu tố then chốt ảnh hưởng đến quyết định lựa chọn và đánh giá thương hiệu."
       },
       { type: "img", name: "2.1", caption: "Xu hướng trải nghiệm mua sắm tại cửa hàng bánh hiện đại" },
       {
         type: "p",
-        text: "Nếu trước đây cửa hàng chủ yếu được xem là nơi trưng bày và giao dịch sản phẩm thì hiện nay, không gian bán lẻ còn đóng vai trò như một điểm tiếp xúc trực tiếp giữa thương hiệu và người tiêu dùng. Khách hàng không chỉ quan tâm đến sản phẩm mình mua mà còn hình thành cảm nhận thông qua cách bài trí, ánh sáng, màu sắc, sự thuận tiện trong di chuyển và phong cách phục vụ tại cửa hàng."
+        text: "Nếu trước đây cửa hàng chỉ đơn thuần là nơi trưng bày và giao dịch, thì hiện nay, không gian bán lẻ đóng vai trò như một điểm tiếp xúc trực tiếp giữa thương hiệu và khách hàng. Cảm nhận của người mua được hình thành ngay từ:"
       },
-      {
-        type: "p",
-        text: "Đối với ngành bánh, yếu tố này càng có ý nghĩa bởi khách hàng thường trực tiếp quan sát, lựa chọn và đánh giá sản phẩm trước khi đưa ra quyết định mua hàng. Một không gian được tổ chức hợp lý, sạch sẽ, có tính thẩm mỹ và bố cục trưng bày khoa học sẽ góp phần tạo cảm giác dễ chịu, đồng thời giúp quá trình mua sắm trở nên thuận tiện hơn."
-      },
-      {
-        type: "p",
-        text: "Vì vậy, việc đầu tư vào thiết kế cửa hàng bánh không chỉ phục vụ mục đích kinh doanh mà còn góp phần thể hiện hình ảnh, cá tính và giá trị của thương hiệu."
-      },
-
-      { type: "h2", text: "2. Xu hướng hiện đại hóa không gian cửa hàng bánh" },
-      {
-        type: "p",
-        text: "Trong bối cảnh hành vi tiêu dùng ngày càng đa dạng, không gian cửa hàng đang dần trở thành yếu tố quan trọng trong chiến lược xây dựng trải nghiệm thương hiệu, giúp truyền tải bản sắc và tạo sự khác biệt trên thị trường."
-      },
-      { type: "h2", text: "2.1. Xu hướng thiết kế hiện đại và tối giản" },
-      {
-        type: "p",
-        text: "Một trong những hướng tiếp cận đáng chú ý trong thiết kế không gian bán lẻ là phong cách hiện đại, tối giản — tập trung vào công năng, đường nét thiết kế gọn gàng, màu sắc hài hòa và hạn chế những chi tiết trang trí không cần thiết."
-      },
-      { type: "img", name: "2.2", caption: "Phong cách thiết kế tối giản giúp làm nổi bật sản phẩm" },
-      {
-        type: "p",
-        text: "Đối với cửa hàng bánh, thiết kế tối giản giúp không gian trở nên thông thoáng, tạo điều kiện để sản phẩm trở thành tâm điểm trong quá trình trưng bày. Việc sử dụng màu sắc có chủ đích, ánh sáng phù hợp và nội thất bố trí khoa học cũng góp phần tạo nên tổng thể hài hòa, chuyên nghiệp."
-      },
-      { type: "h2", text: "2.2. Chú trọng trải nghiệm khách hàng tại điểm bán" },
-      {
-        type: "p",
-        text: "Không gian cửa hàng không chỉ cần đẹp mà còn phải đáp ứng tốt nhu cầu sử dụng thực tế. Các yếu tố như lối đi, vị trí trưng bày, khu vực thanh toán, ánh sáng và cách sắp xếp sản phẩm đều ảnh hưởng đến sự thuận tiện trong quá trình mua sắm."
-      },
-      {
-        type: "p",
-        text: "Xu hướng hiện đại hóa cửa hàng không đơn thuần là thay đổi diện mạo bên ngoài mà còn hướng đến việc tối ưu toàn bộ hành trình mua sắm của khách hàng."
-      },
-      { type: "h2", text: "2.3. Xây dựng không gian đồng bộ với nhận diện thương hiệu" },
-      {
-        type: "p",
-        text: "Một không gian bán lẻ hiệu quả cần thể hiện sự thống nhất giữa thiết kế nội thất và hình ảnh thương hiệu. Màu sắc, biển hiệu, vật liệu, cách trang trí và khu vực trưng bày cần được định hướng đồng bộ để tạo nên dấu ấn riêng và tăng khả năng ghi nhớ."
-      },
-
-      { type: "h2", text: "3. Fresh Garden — Nền tảng thương hiệu và cơ hội phát triển tại điểm bán" },
-      {
-        type: "p",
-        text: "Fresh Garden là thương hiệu hoạt động trong lĩnh vực bánh và thực phẩm, với quá trình phát triển bắt đầu từ năm 2010. Trong hành trình xây dựng thương hiệu, Fresh Garden chú trọng phát triển sản phẩm, sáng tạo hương vị và duy trì hoạt động sản xuất bánh tươi mỗi ngày."
-      },
-      { type: "img", name: "2.3", caption: "Nền tảng thương hiệu Fresh Garden từ năm 2010" },
-      {
-        type: "p",
-        text: "Bên cạnh việc tiếp tục phát triển chất lượng sản phẩm, đổi mới không gian bán lẻ là hướng đi chiến lược để Fresh Garden nâng cao trải nghiệm và thích ứng với những thay đổi trong hành vi tiêu dùng hiện đại."
-      },
-
-      { type: "h2", text: "4. Thách thức cạnh tranh và yêu cầu làm mới hình ảnh tại điểm bán" },
-      { type: "p", text: "Một số khía cạnh trọng tâm trong quá trình đánh giá và đổi mới không gian bao gồm:" },
       {
         type: "ul",
         items: [
-          "Nhận diện mặt tiền: Biển hiệu, màu sắc và cách thể hiện thương hiệu cần có tính nhất quán, dễ nhận biết.",
-          "Thiết kế nội thất: Bố cục không gian cần đảm bảo tính thẩm mỹ, công năng và sự thông thoáng.",
-          "Khu vực trưng bày: Sản phẩm cần được sắp xếp khoa học, dễ quan sát và thuận tiện lựa chọn.",
-          "Ánh sáng và màu sắc: Cần tạo cảm giác hài hòa, dễ chịu và hỗ trợ làm nổi bật sản phẩm.",
-          "Trải nghiệm mua sắm: Lối di chuyển, khu vực thanh toán và cách tổ chức các điểm tiếp xúc cần được tối ưu."
+          "Cách bài trí, ánh sáng và phối màu không gian.",
+          "Sự thuận tiện trong việc di chuyển và chọn món.",
+          "Phong cách phục vụ chuyên nghiệp tại cửa hàng."
         ]
       },
-      { type: "h2", text: "Kết luận" },
+      {
+        type: "p",
+        text: "Đặc biệt với ngành bánh, khách hàng thường có thói quen trực tiếp quan sát, lựa chọn và đánh giá sản phẩm trước khi thanh toán. Một cửa hàng sạch sẽ, thẩm mỹ và có bố cục khoa học không chỉ tạo cảm giác dễ chịu mà còn thể hiện rõ hình ảnh, cá tính và giá trị cốt lõi của thương hiệu trong dài hạn."
+      },
+
+      { type: "h2", text: "2. Xu hướng thiết kế cửa hàng bánh hiện đại hiện nay" },
+      {
+        type: "p",
+        text: "Để tạo sự khác biệt trên thị trường, nhiều thương hiệu bán lẻ đang chuyển dịch từ việc tập trung thuần túy vào công năng trưng bày sang khai thác không gian như một phương tiện truyền tải bản sắc riêng."
+      },
+      { type: "h2", text: "2.1. Phong cách thiết kế hiện đại và tối giản" },
+      {
+        type: "p",
+        text: "Thiết kế hiện đại, tối giản tập trung vào công năng, đường nét gọn gàng, màu sắc hài hòa và lược bỏ các chi tiết rườm rà. Đối với cửa hàng bánh, phong cách này giúp:"
+      },
+      {
+        type: "ul",
+        items: [
+          "Mở rộng không gian, tạo cảm giác thông thoáng.",
+          "Đưa sản phẩm bánh trở thành tâm điểm thu hút ánh nhìn.",
+          "Tạo sự linh hoạt khi thương hiệu cần cập nhật hình ảnh hoặc trang trí theo từng giai đoạn phát triển."
+        ]
+      },
+      { type: "img", name: "2.2", caption: "Phong cách thiết kế tối giản giúp làm nổi bật sản phẩm" },
+
+      { type: "h2", text: "2.2. Tối ưu trải nghiệm khách hàng tại điểm bán" },
+      {
+        type: "p",
+        text: "Đẹp thôi chưa đủ, không gian cửa hàng bánh cần đáp ứng tốt hành trình mua sắm thực tế. Từ lối đi, vị trí kệ trưng bày, khu vực thanh toán đến ánh sáng đều ảnh hưởng trực tiếp đến sự thoải mái của khách hàng. Một bố cục hợp lý sẽ giúp người mua dễ dàng quan sát, chọn lựa và di chuyển mượt mà giữa các khu vực, thay vì gây bất tiện do sắp xếp thiếu khoa học."
+      },
+
+      { type: "h2", text: "2.3. Đồng bộ không gian với nhận diện thương hiệu" },
+      {
+        type: "p",
+        text: "Sự thống nhất giữa thiết kế nội thất và bộ nhận diện thương hiệu — từ màu sắc, biển hiệu, vật liệu đến cách bày trí — tạo nên dấu ấn riêng biệt. Tính nhất quán này giúp khách hàng dễ dàng ghi nhớ thương hiệu ngay trong lần trải nghiệm trực tiếp, từ đó củng cố hình ảnh chuyên nghiệp trên thị trường."
+      },
+
+      { type: "h2", text: "3. Fresh Garden: Nền tảng vững chắc và cơ hội phát triển điểm bán" },
+      {
+        type: "p",
+        text: "Bắt đầu hành trình phát triển từ 12/2010, thương hiệu bánh tươi Fresh Garden đã khẳng định được vị thế nhờ chú trọng sáng tạo hương vị và duy trì quy trình sản xuất bánh tươi chất lượng."
+      },
+      { type: "img", name: "2.3", caption: "Nền tảng thương hiệu Fresh Garden từ 12/2010" },
+      {
+        type: "p",
+        text: "Với ngành hàng bánh tươi, chất lượng và độ tươi mới là nền tảng tạo dựng niềm tin. Tuy nhiên, để thích ứng với hành vi tiêu dùng hiện đại, lợi thế sản phẩm cần đi đôi với việc hoàn thiện trải nghiệm tại điểm tiếp xúc quan trọng nhất là hệ thống cửa hàng."
+      },
+      {
+        type: "p",
+        text: "Đây chính là thời điểm phù hợp để tái định vị Fresh Garden thông qua việc đầu tư đồng bộ không gian bán lẻ. Một diện mạo mới sẽ giúp tôn vinh giá trị sản phẩm, tối ưu sự tiện lợi khi mua sắm và khắc sâu hình ảnh thương hiệu trong tâm trí người tiêu dùng."
+      },
+
+      { type: "h2", text: "4. Thách thức cạnh tranh và các hạng mục cần đổi mới tại cửa hàng" },
+      {
+        type: "p",
+        text: "Khi ranh giới khác biệt về sản phẩm dần thu hẹp, không gian bán lẻ trở thành “vũ khí” giúp thương hiệu giữ chân khách hàng. Đối với Fresh Garden, quá trình làm mới hình ảnh tại điểm bán cần được đánh giá khách quan dựa trên 5 khía cạnh cốt lõi sau:"
+      },
+      {
+        type: "ul",
+        items: [
+          "Nhận diện mặt tiền: Biển hiệu, màu sắc và cách thể hiện thương hiệu phải nhất quán, nổi bật và dễ nhận biết từ xa.",
+          "Thiết kế nội thất: Bố cục cần đảm bảo hài hòa giữa tính thẩm mỹ, công năng sử dụng và sự thông thoáng.",
+          "Khu vực trưng bày: Sản phẩm được sắp xếp khoa học, thuận tiện cho việc quan sát và tự lựa chọn.",
+          "Ánh sáng và màu sắc: Tạo cảm giác dễ chịu, ấm cúng đồng thời làm nổi bật màu sắc hấp dẫn của bánh.",
+          "Trải nghiệm mua sắm: Tối ưu hóa lối di chuyển, khu vực thanh toán và các điểm chạm tương tác với khách hàng."
+        ]
+      },
+      {
+        type: "p",
+        text: "Việc khảo sát và đánh giá thực tế từng hạng mục tại hệ thống cửa hàng sẽ giúp Fresh Garden lựa chọn giải pháp cải thiện trúng đích, hiệu quả, thay vì chỉ thay đổi yếu tố trang trí bề nổi."
+      },
       { type: "img", name: "2.4", caption: "Đổi mới không gian đồng bộ với nhận diện thương hiệu" },
       {
         type: "p",
-        text: "Việc tái định vị theo phong cách hiện đại, trẻ trung và tối giản góp phần xây dựng diện mạo mới, nâng cao tính đồng bộ trong nhận diện và hoàn thiện trải nghiệm khách hàng tại điểm bán. Fresh Garden không chỉ mang đến những sản phẩm bánh chất lượng mà còn hướng đến xây dựng một không gian mua sắm hiện đại, nơi mỗi trải nghiệm của khách hàng đều góp phần tạo nên giá trị thương hiệu."
+        text: "Trong thị trường bánh đầy cạnh tranh, đổi mới không gian bán lẻ là bước đi chiến lược mở ra nhiều triển vọng cho Fresh Garden. Định hướng tái định vị theo phong cách hiện đại, trẻ trung và tối giản không chỉ mang lại diện mạo mới đồng bộ, mà còn hoàn thiện trải nghiệm khách hàng tại mỗi điểm bán. Nhờ đó, mỗi chuyến ghé thăm cửa hàng Fresh Garden sẽ không đơn thuần là mua sắm, mà trở thành một trải nghiệm giá trị gắn liền với hình ảnh thương hiệu."
       }
     ]
   },
