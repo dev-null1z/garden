@@ -510,6 +510,7 @@ const ALL_ARTICLES = [
         type: "p",
         text: "Khi không gian cửa hàng mở rộng để khách hàng nán lại lâu hơn, bài toán đặt ra cho Fresh Garden không chỉ là thêm bàn ghế mà còn là làm sao để thực đơn đủ sức giữ chân thực khách qua nhiều khung giờ khác nhau. Nếu chỉ tập trung vào các dòng bánh ngọt hay bánh kem truyền thống, trải nghiệm ngồi tại quán sẽ khó đáp ứng trọn vẹn nhu cầu ăn uống đa dạng từ sáng đến tối của người tiêu dùng hiện đại."
       },
+      { type: "img", name: "8.6", caption: "Tủ bánh đa dạng các dòng bánh tươi, bánh mặn phục vụ suốt cả ngày" },
       {
         type: "p",
         text: "Bởi vậy, song hành cùng việc nâng cấp không gian, Fresh Garden tiến hành mở rộng và sắp xếp lại danh mục sản phẩm theo hướng cân bằng hơn. Bên cạnh thế mạnh cốt lõi là các dòng bánh tươi nướng mỗi ngày, thực đơn được bổ sung thêm nhóm bánh mặn giàu năng lượng cho bữa chính nhanh gọn, các dòng bánh lạnh tráng miệng cho buổi chiều thư giãn và hệ đồ uống pha chế giúp cân bằng vị giác khi thưởng thức tại chỗ."
