@@ -501,7 +501,7 @@ const ALL_ARTICLES = [
   {
     slug: "thuc-don-fresh-garden-cho-nhung-buoi-ngoi-lai",
     category: "product",
-    cover: "11.4",
+    cover: "8.5",
     title: "Không chỉ có bánh ngọt: Thực đơn Fresh Garden cho những buổi ngồi lại trọn vẹn",
     summary: "Mở rộng danh mục từ bánh tươi nướng mỗi ngày sang bánh mặn, bánh lạnh tráng miệng và đồ uống pha chế theo từng khung giờ.",
     blocks: [
@@ -517,7 +517,7 @@ const ALL_ARTICLES = [
         type: "p",
         text: "Khám phá chi tiết thực đơn và gợi ý ghép món cho từng khung giờ tại Fresh Garden ngay dưới đây:"
       },
-      { type: "img", name: "11.4", caption: "Các dòng bánh và đồ uống đa dạng tại Fresh Garden" },
+      { type: "img", name: "8.5", caption: "Infographic thực đơn và gợi ý ghép món tại Fresh Garden" },
       {
         type: "p",
         text: "Sự mở rộng về thực đơn cho thấy bước đi tính toán kỹ lưỡng của Fresh Garden trong chiến dịch tái định vị lần này. Khi chiếc bánh tươi quen thuộc được đặt cạnh một ly trà mát và một chỗ ngồi dễ chịu, trải nghiệm tại cửa hàng không còn chỉ là hành động mua sắm đơn thuần, mà trở thành một thói quen thưởng thức trọn vẹn mỗi ngày."
