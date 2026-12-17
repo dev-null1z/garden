@@ -15,14 +15,12 @@ const CATEGORY_META = {
 };
 
 const HOME_STORY_DATA = {
-  kicker: "Hành trình thương hiệu",
   title: "Fresh Garden Tái Định Vị Thương Hiệu: Bước Chuyển Mình Từ Cổ Điển Đến Hiện Đại",
   intros: [
     "Sau hơn 15 năm gắn liền với hình ảnh tiệm bánh tươi truyền thống, Fresh Garden tái định vị thương hiệu với màn “lột xác” toàn diện về logo và hệ thống nhận diện. Không đơn thuần là sự thay đổi về mặt thị giác, đợt đổi mới này phản ánh chiến lược dài hạn nhằm thích ứng với thị hiếu khách hàng trẻ và khẳng định vị thế vững chắc trên thị trường F&B Việt Nam."
   ],
   chapters: [
     {
-      badge: "1.1 · Khởi nguồn",
       title: "1.1. Khởi nguồn với cam kết “Bánh tươi mỗi ngày”",
       paragraphs: [
         "Trước khi bước vào giai đoạn chuyển mình mạnh mẽ, Fresh Garden đã xây dựng được nền tảng vững chắc suốt hơn một thập kỷ qua.",
@@ -33,7 +31,6 @@ const HOME_STORY_DATA = {
       caption: "Cửa hàng bánh tại Hà Nội (Sưu tầm)"
     },
     {
-      badge: "1.2 · Mở rộng",
       title: "1.2. Mở rộng quy mô và đa dạng hóa sản phẩm",
       paragraphs: [
         "Từ vài cửa hàng đầu tiên tại Hà Nội, Fresh Garden nhanh chóng mở rộng mạng lưới ra khắp các quận nội thành và nhiều tỉnh thành phía Bắc, cán mốc hơn 100 cửa hàng cùng điểm bán.",
@@ -43,7 +40,6 @@ const HOME_STORY_DATA = {
       caption: "Mở rộng hơn 100 cửa hàng và điểm bán"
     },
     {
-      badge: "1.3 · Chuyển dịch",
       title: "1.3. Chuyển dịch sang mô hình “Bánh & Cà Phê”",
       paragraphs: [
         "Để bắt kịp nhịp sống năng động, hãng đã thử nghiệm và nhân rộng mô hình Fresh Garden – Bánh và Cà phê. Khách hàng không chỉ ghé mua mang đi mà còn có thể ngồi lại thưởng thức cà phê, trà cùng bánh tươi.",
@@ -53,7 +49,6 @@ const HOME_STORY_DATA = {
       caption: "Mô hình kết hợp Bánh và Cà phê hiện đại"
     },
     {
-      badge: "Mục 02 · Chiến lược",
       title: "2. Ý nghĩa chiến lược đằng sau đợt tái định vị thương hiệu",
       paragraphs: [
         "Hơn 15 năm hoạt động mang lại cho Fresh Garden ba lợi thế lớn mà các chuỗi F&B mới nổi khó có được: chất lượng sản phẩm ổn định, tệp khách hàng trung thành và hệ thống vận hành bài bản.",
@@ -63,7 +58,6 @@ const HOME_STORY_DATA = {
       caption: "Làm mới bản thân trên nền tảng di sản hơn 15 năm"
     },
     {
-      badge: "Mục 03 · Nhận diện mới",
       title: "3. Giải mã bộ nhận diện thương hiệu mới của Fresh Garden",
       paragraphs: [
         "Logo tinh gọn và giàu năng lượng: Biểu tượng khung vuông chữ “FG” góc cạnh trước đây được gỡ bỏ hoàn toàn, thay bằng phông chữ viết thường bo tròn thân thiện và thanh lịch hơn. Điểm nhấn đắt giá nằm ở chữ “f” trong cụm từ freshgarden, được cách điệu thành hình chiếc lá mầm màu cam hồng rực rỡ — tượng trưng cho sự sinh sôi, tươi mới và năng lượng tích cực.",
@@ -74,7 +68,6 @@ const HOME_STORY_DATA = {
       caption: "Logo và bảng màu nhận diện mới của Fresh Garden"
     },
     {
-      badge: "Mục 04 · Giá trị cốt lõi",
       title: "4. Giữ vững giá trị cốt lõi trong diện mạo mới",
       paragraphs: [
         "Dù thay đổi mạnh mẽ về hình thức bên ngoài, chiến lược định vị của Fresh Garden vẫn giữ nguyên kim chỉ nam suốt hơn một thập kỷ qua.",
@@ -85,7 +78,6 @@ const HOME_STORY_DATA = {
     }
   ],
   conclusion: {
-    title: "Kết luận",
     paragraphs: [
       "Màn “thay áo” của Fresh Garden không chỉ là một chiến dịch tiếp thị bề nổi, mà là bước chuyển mình mang tính chiến lược dài hạn. Bằng cách kết hợp khéo léo giữa di sản “Bánh tươi mỗi ngày” và hơi thở đương đại trong thiết kế lẫn không gian trải nghiệm, Fresh Garden đang củng cố vững chắc vị thế trên thị trường, sẵn sàng chinh phục thế hệ khách hàng mới.",
       "Bạn ấn tượng nhất với thay đổi nào trong diện mạo mới của Fresh Garden? Hãy ghé cửa hàng gần nhất để trải nghiệm không gian hiện đại và thưởng thức những mẻ bánh tươi mỗi ngày!"
@@ -352,21 +344,34 @@ const ALL_ARTICLES = [
     blocks: [
       {
         type: "p",
-        text: "Một thương hiệu gắn bó lâu năm với khách hàng thường tạo ra thói quen rất rõ ràng: người ta nhớ đến màu sắc bảng hiệu, cách bày trí quầy kệ và cả nhịp ghé mua nhanh gọn mỗi ngày. Với Fresh Garden, suốt hơn 15 năm qua, hình ảnh tiệm bánh quen thuộc tại nhiều góc phố Hà Nội đã trở thành điểm dừng chân quen thuộc cho những buổi sáng vội hay những dịp mua bánh kỷ niệm. Tuy nhiên, khi nhịp sống đô thị thay đổi, nhu cầu của khách hàng không còn dừng lại ở việc mua nhanh mang về mà mở rộng sang mong muốn có một chỗ ngồi thoải mái để thưởng thức ngay tại quán."
+        text: "Một thương hiệu gắn bó lâu năm thường in sâu trong tâm trí khách hàng bằng những thói quen rất rõ nét: màu sắc bảng hiệu, cách bài trí quầy kệ hay nhịp ghé mua nhanh gọn mỗi ngày. Suốt hơn 15 năm qua, Fresh Garden đã trở thành điểm dừng chân gắn liền với nhiều góc phố Hà Nội — nơi ghé qua cho những buổi sáng vội vã hay những dịp chọn bánh kỷ niệm. Tuy nhiên, khi nhịp sống đô thị thay đổi, nhu cầu của thực khách không còn dừng lại ở việc mua nhanh mang về mà mở rộng sang mong muốn có một chỗ ngồi thoải mái để thưởng thức bánh và đồ uống ngay tại quán."
       },
       { type: "img", name: "9.1", caption: "Không gian cửa hàng Fresh Garden diện mạo mới" },
+      { type: "h2", text: "Bước chuyển mình trong không gian và nhận diện của Fresh Garden" },
       {
         type: "p",
-        text: "Từ thực tế đó, Fresh Garden từng bước làm mới diện mạo cửa hàng theo hướng trẻ trung và cởi mở hơn. Sự thay đổi không chỉ thể hiện qua màu sắc nhận diện hay kiểu dáng logo mềm mại, mà nằm ở việc tái cấu trúc toàn bộ không gian bên trong để bổ sung khu vực ngồi lại. Nếu diện mạo cũ ưu tiên tối đa diện tích trưng bày cho mô hình bán mang đi, thì không gian mới tạo ra sự cân bằng giữa quầy bánh mở và khu vực bàn ghế thư giãn."
+        text: "Từ thực tế đó, Fresh Garden diện mạo mới đã từng bước được triển khai theo hướng trẻ trung và cởi mở hơn. Sự đổi mới không chỉ thể hiện ở bảng màu nhận diện tươi sáng hay đường nét logo mềm mại, mà nằm ở việc tái cấu trúc toàn bộ bố cục bên trong cửa hàng."
       },
       {
         type: "p",
-        text: "Dưới đây là toàn cảnh những thay đổi trực quan về diện mạo và cấu trúc không gian của Fresh Garden trong lần tái định vị này:"
+        text: "Nếu mô hình cũ ưu tiên tối đa diện tích quầy kệ phục vụ khách mua mang đi (take-away), thì không gian mới lại tạo nên sự cân bằng hài hòa giữa:"
+      },
+      {
+        type: "ul",
+        items: [
+          "Quầy bánh mở: Dễ quan sát, thuận tiện lựa chọn và làm nổi bật sự tươi mới của sản phẩm.",
+          "Khu vực bàn ghế thư giãn: Tiện nghi, thoáng đãng để khách hàng dừng chân nghỉ ngơi, trò chuyện."
+        ]
       },
       { type: "img", name: "9.3", caption: "Cấu trúc không gian mở rộng khu vực ngồi lại" },
+      { type: "h2", text: "Không chỉ là tiệm bánh, mà là điểm hẹn trải nghiệm" },
       {
         type: "p",
-        text: "Với phong cách thiết kế trẻ trung, tối giản, thoáng đãng cùng khu vực chỗ ngồi tiện nghi, Fresh Garden mong muốn mang đến một trải nghiệm gần gũi và trọn vẹn hơn trong mỗi lần ghé thăm. Từ đó, cửa hàng không còn đơn thuần là nơi mua những chiếc bánh tươi mà dần trở thành điểm hẹn để thưởng thức đồ uống, gặp gỡ bạn bè và tận hưởng những khoảng thời gian thư giãn."
+        text: "Nhìn chung, sự thay đổi trong thiết kế của Fresh Garden không chỉ dừng lại ở việc làm mới vẻ bề ngoài, mà còn thể hiện nỗ lực thấu hiểu khách hàng hiện đại. Với phong cách trẻ trung, tối giản và thoáng đãng, cửa hàng mang đến cảm giác gần gũi, trọn vẹn hơn trong mỗi lần ghé thăm."
+      },
+      {
+        type: "p",
+        text: "Giờ đây, Fresh Garden không đơn thuần là nơi mua những chiếc bánh tươi, mà dần trở thành điểm hẹn để thưởng thức đồ uống, gặp gỡ bạn bè và tận hưởng những phút giây thư giãn. Đây chính là bước chuyển quan trọng trong hành trình tái định vị Fresh Garden, đưa thương hiệu đến gần hơn với phong cách sống năng động và nhu cầu trải nghiệm ngày càng đa dạng của người tiêu dùng."
       },
       { type: "p", text: "Fresh Garden — Rộng chỗ ngồi, trọn trải nghiệm." }
     ]
