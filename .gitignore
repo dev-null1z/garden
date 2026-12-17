@@ -1,0 +1,4 @@
+# Bỏ qua file video gốc dung lượng lớn (đã nén sang videos/khong-gian.mp4)
+videos/*.mov
+.DS_Store
+Thumbs.db

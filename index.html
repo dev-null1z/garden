@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fresh Garden — Diện Mạo Mới, Trải Nghiệm Mới</title>
+  <meta name="description" content="Fresh Garden — Làm mới không gian, giữ trọn vị tươi. Khám phá diện mạo mới, không gian ngồi lại, thực đơn đa dạng và câu chuyện thương hiệu." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Quicksand:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./css/style.css?v=14" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="nav-inner">
+      <a class="brand" href="#home" data-page="home" aria-label="Fresh Garden Trang chủ">
+        <span class="brand-name">freshgarden</span>
+        <svg class="fg-leaves" viewBox="0 0 32 32" fill="none" aria-hidden="true">
+          <path d="M10 15C8.5 9.5 11.5 4 15.5 3.5C16.5 8.5 14 13.5 10 15Z" fill="#eb6b5c" />
+          <path d="M14.5 17.5C15.5 12.5 20.5 9.5 24.5 11.5C23 16.5 18.5 18.5 14.5 17.5Z" fill="#eb6b5c" />
+          <path d="M14.5 20.5C18.5 19 23.5 20.5 24.5 24.5C20 26 16 24 14.5 20.5Z" fill="#eb6b5c" />
+        </svg>
+      </a>
+
+      <button class="nav-toggle" id="nav-toggle" type="button" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="main-nav">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+          <line x1="4" y1="6" x2="20" y2="6" />
+          <line x1="4" y1="12" x2="20" y2="12" />
+          <line x1="4" y1="18" x2="20" y2="18" />
+        </svg>
+      </button>
+
+      <nav class="nav-links" id="main-nav" aria-label="Điều hướng chính">
+        <button class="nav-btn active" type="button" data-page="home">Trang chủ</button>
+        <button class="nav-btn" type="button" data-page="rebrand">Tái định vị</button>
+        <button class="nav-btn" type="button" data-page="space">Không gian</button>
+        <button class="nav-btn" type="button" data-page="product">Sản phẩm</button>
+        <button class="nav-btn" type="button" data-page="story">Câu chuyện</button>
+        <button class="nav-btn" type="button" data-page="contact">Liên hệ</button>
+      </nav>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- TRANG CHỦ -->
+    <section class="page-view active" id="page-home">
+      <div class="hero-full">
+        <div class="hero">
+          <div class="hero-copy">
+            <span class="eyebrow">Fresh Garden · Diện Mạo Mới, Trải Nghiệm Mới</span>
+            <h1>Vị bánh quen trong một không gian mới</h1>
+            <div class="slogan">LÀM MỚI KHÔNG GIAN, GIỮ TRỌN VỊ TƯƠI</div>
+            <p class="lead">
+              Từ tiệm bánh tươi gắn bó hơn 15 năm, Fresh Garden mở rộng thêm không gian ngồi lại trẻ trung, tối giản và thân thiện hơn — để mỗi lần ghé qua đều là một trải nghiệm dễ chịu.
+            </p>
+            <div class="cta-row">
+              <button class="btn-main" type="button" data-page="rebrand">Khám phá Tái định vị →</button>
+              <button class="btn-ghost" type="button" data-page="space">Xem Không gian mới</button>
+            </div>
+          </div>
+
+          <aside class="hero-panel">
+            <small>Định hướng mới</small>
+            <h2>Rộng chỗ ngồi, trọn trải nghiệm</h2>
+            <p>
+              Không chỉ mua mang đi nhanh gọn, giờ đây bạn có thể dừng chân thưởng thức bánh tươi, bánh mặn và đồ uống trong không gian sáng sủa, gần gũi.
+            </p>
+            <div class="pill-list">
+              <span class="pill-item">Bánh tươi mỗi ngày</span>
+              <span class="pill-item">Không gian ngồi lại</span>
+              <span class="pill-item">Thực đơn đa dạng</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+
+      <div class="home-highlights">
+        <div class="section-mini-head">
+          <h2>Khám phá nhanh các chuyên mục</h2>
+          <span>Chọn một mục bên dưới để xem chi tiết</span>
+        </div>
+        <div class="highlight-grid">
+          <div class="highlight-card" data-page="rebrand">
+            <span class="highlight-badge">Tái định vị</span>
+            <h3>Lột xác nhận diện &amp; góc nhìn thị trường</h3>
+            <p>Hành trình từ 2010 đến mô hình Bánh &amp; Cà Phê hiện đại, trẻ trung.</p>
+          </div>
+          <div class="highlight-card" data-page="space">
+            <span class="highlight-badge">Không gian</span>
+            <h3>Từ mua mang đi đến điểm hẹn ngồi lại</h3>
+            <p>Thiết kế tối giản, sắc xanh mint sáng sủa cùng góc ngồi thư giãn.</p>
+          </div>
+          <div class="highlight-card" data-page="product">
+            <span class="highlight-badge">Sản phẩm</span>
+            <h3>Thực đơn trọn vẹn cho mọi khung giờ</h3>
+            <p>Kết hợp bánh tươi, bánh mặn, bánh lạnh tráng miệng và đồ uống pha chế.</p>
+          </div>
+          <div class="highlight-card" data-page="story">
+            <span class="highlight-badge">Câu chuyện</span>
+            <h3>5 giá trị cốt lõi &amp; lời hứa thương hiệu</h3>
+            <p>Lắng nghe cảm nhận thực tế từ khách hàng lâu năm đến người lần đầu ghé quán.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="home-story" id="home-story"></div>
+
+      <div class="page-pager">
+        <span></span>
+        <button class="pager-btn" type="button" data-page="rebrand">Trang tiếp: Tái định vị →</button>
+      </div>
+    </section>
+
+    <!-- TÁI ĐỊNH VỊ -->
+    <section class="page-view" id="page-rebrand">
+      <div class="page-head">
+        <div class="page-kicker">Tái định vị thương hiệu</div>
+        <h1>Bước chuyển mình từ cổ điển đến phong cách sống hiện đại</h1>
+        <p>Chiến lược làm mới nhận diện, xu hướng thị trường và chân dung khách hàng mục tiêu của Fresh Garden.</p>
+      </div>
+
+      <div class="grid-2" id="grid-rebrand"></div>
+
+      <div class="page-pager">
+        <button class="pager-btn" type="button" data-page="home">← Trang chủ</button>
+        <button class="pager-btn" type="button" data-page="space">Trang tiếp: Không gian →</button>
+      </div>
+    </section>
+
+    <!-- KHÔNG GIAN -->
+    <section class="page-view" id="page-space">
+      <div class="page-head">
+        <div class="page-kicker">Không gian cửa hàng</div>
+        <h1>Từ tiệm bánh mua mang đi đến điểm hẹn ngồi lại thoải mái</h1>
+        <p>Thiết kế tối giản, ánh sáng hài hòa, góc nhìn bên ngoài, bên trong và ý nghĩa không gian mới.</p>
+      </div>
+
+      <div class="space-showcase" id="space-showcase"></div>
+
+      <div class="grid-2" id="grid-space"></div>
+
+      <div class="page-pager">
+        <button class="pager-btn" type="button" data-page="rebrand">← Tái định vị</button>
+        <button class="pager-btn" type="button" data-page="product">Trang tiếp: Sản phẩm →</button>
+      </div>
+    </section>
+
+    <!-- SẢN PHẨM -->
+    <section class="page-view" id="page-product">
+      <div class="page-head">
+        <div class="page-kicker">Sản phẩm &amp; Thực đơn</div>
+        <h1>Giữ trọn vị bánh tươi, mở rộng lựa chọn cho mọi khung giờ</h1>
+        <p>Sự kết hợp hài hòa giữa bánh ngọt truyền thống, bánh mặn giàu năng lượng, bánh lạnh tráng miệng và đồ uống pha chế.</p>
+      </div>
+
+      <div class="product-layout">
+        <div id="grid-product"></div>
+
+        <section class="flavor-quiz-section" id="flavor-quiz" aria-label="Chọn vị bánh phù hợp"></section>
+
+        <section class="menu-showcase" aria-label="Thực đơn tiêu biểu">
+          <div class="section-mini-head">
+            <h2>Thực đơn tiêu biểu</h2>
+            <span>Một số lựa chọn bánh tươi, bánh kem và đồ uống tại Fresh Garden</span>
+          </div>
+          <div class="menu-grid" id="product-menu-grid"></div>
+        </section>
+
+        <div class="menu-moments">
+          <div class="moment-card">
+            <span class="moment-time">Buổi sáng</span>
+            <h3>Khởi đầu gọn nhẹ</h3>
+            <p>Bánh mì tươi nướng mỗi ngày, croissant bơ thơm cùng một ly cà phê sữa hoặc trà ấm.</p>
+          </div>
+          <div class="moment-card">
+            <span class="moment-time">Buổi trưa</span>
+            <h3>Nạp nhanh năng lượng</h3>
+            <p>Bánh mì áp chảo, burger, pizza mini kết hợp trà trái cây thanh mát cho bữa trưa tiện lợi.</p>
+          </div>
+          <div class="moment-card">
+            <span class="moment-time">Buổi chiều</span>
+            <h3>Thư giãn &amp; gặp gỡ</h3>
+            <p>Bánh lạnh mousse, tiramisu, chiffon hoặc su kem dùng kèm trà hoa quả trong góc ngồi thoáng sáng.</p>
+          </div>
+          <div class="moment-card">
+            <span class="moment-time">Dịp đặc biệt</span>
+            <h3>Chia sẻ niềm vui</h3>
+            <p>Bánh kem sinh nhật, bánh kỷ niệm được chăm chút từ nguyên liệu đến tạo hình tinh tế.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="page-pager">
+        <button class="pager-btn" type="button" data-page="space">← Không gian</button>
+        <button class="pager-btn" type="button" data-page="story">Trang tiếp: Câu chuyện →</button>
+      </div>
+    </section>
+
+    <!-- CÂU CHUYỆN -->
+    <section class="page-view" id="page-story">
+      <div class="page-head">
+        <div class="page-kicker">Câu chuyện thương hiệu</div>
+        <h1>Những giá trị cốt lõi, góc nhìn khách hàng &amp; lời hứa thương hiệu</h1>
+        <p>5 giá trị cốt lõi, phỏng vấn cảm nhận thực tế và lời hứa đồng hành cùng khách hàng trong chặng đường mới.</p>
+      </div>
+
+      <div class="quote-banner">
+        "Lần nào vào tiệm bánh của họ cũng mê, mê từ mùi hương khi bước vào cửa tiệm, đến sản phẩm đa dạng với cách bài trí tinh tế."
+        <span>— Chia sẻ của bà Nguyễn Thu Hà, nhà sáng lập Fresh Garden (VTC News)</span>
+      </div>
+
+      <div class="grid-3" id="grid-story"></div>
+
+      <div class="page-pager">
+        <button class="pager-btn" type="button" data-page="product">← Sản phẩm</button>
+        <button class="pager-btn" type="button" data-page="contact">Trang tiếp: Liên hệ →</button>
+      </div>
+    </section>
+
+    <!-- CHI TIẾT BÀI VIẾT -->
+    <section class="page-view" id="page-article">
+      <div class="back-bar">
+        <button class="pager-btn" id="back-to-category" type="button">← Quay lại chuyên mục</button>
+      </div>
+      <article class="article-page-box">
+        <h1 id="article-page-title"></h1>
+        <div class="article-content" id="article-page-body"></div>
+        <div class="page-pager">
+          <button class="pager-btn" id="article-prev-btn" type="button">← Bài trước</button>
+          <button class="pager-btn" id="article-next-btn" type="button">Bài tiếp theo →</button>
+        </div>
+      </article>
+    </section>
+
+    <!-- LIÊN HỆ -->
+    <section class="page-view" id="page-contact">
+      <div class="page-head">
+        <div class="page-kicker">Liên hệ</div>
+        <h1>Kết nối cùng Fresh Garden</h1>
+        <p>Thông tin hệ thống, mạng xã hội và hộp thư chia sẻ cảm nhận về không gian mới.</p>
+      </div>
+
+      <div class="contact-box">
+        <div class="contact-info">
+          <h2>Fresh Garden</h2>
+          <ul class="contact-list">
+            <li><strong>Công ty TNHH PHD</strong></li>
+            <li>Địa chỉ: 46 An Dương, phường Hồng Hà, Hà Nội</li>
+            <li>
+              Hotline đặt hàng: <a href="tel:02438563856">024 3856 3856</a> · CSKH: <a href="tel:19002075">1900 2075</a>
+            </li>
+            <li>
+              Email: <a href="mailto:cskh@freshgarden.vn">cskh@freshgarden.vn</a> · Website:
+              <a href="https://www.freshgarden.vn" target="_blank" rel="noopener noreferrer">www.freshgarden.vn</a>
+            </li>
+          </ul>
+          <div class="social-row">
+            <a class="social-btn" href="https://www.facebook.com/freshgarden.vn" target="_blank" rel="noopener noreferrer">Facebook</a>
+            <a class="social-btn" href="https://www.tiktok.com/@freshgarden.vn" target="_blank" rel="noopener noreferrer">TikTok</a>
+          </div>
+        </div>
+
+        <form class="contact-form" id="contact-form">
+          <div class="form-field">
+            <label for="contact-name">Tên của bạn</label>
+            <input id="contact-name" type="text" placeholder="Nhập họ tên" required />
+          </div>
+          <div class="form-field">
+            <label for="contact-email">Email của bạn</label>
+            <input id="contact-email" type="email" placeholder="name@example.com" required />
+          </div>
+          <div class="form-field">
+            <label for="contact-message">Cảm nhận của bạn</label>
+            <textarea id="contact-message" rows="3" placeholder="Chia sẻ cảm nhận của bạn về không gian mới..." required></textarea>
+          </div>
+          <button type="submit">Gửi lời nhắn</button>
+          <div class="sent-note" id="sent-note" aria-live="polite"></div>
+        </form>
+      </div>
+
+      <div class="page-pager">
+        <button class="pager-btn" type="button" data-page="story">← Câu chuyện</button>
+        <button class="pager-btn" type="button" data-page="home">Về Trang chủ</button>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    freshgarden · Làm mới không gian, giữ trọn vị tươi
+  </footer>
+
+  <script src="./js/data.js?v=14"></script>
+  <script src="./js/app.js?v=14"></script>
+</body>
+</html>
