@@ -731,19 +731,12 @@ img {
   min-height: 260px;
   border-bottom: none;
   border-right: 1px solid var(--line);
-  background: var(--cream);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  padding: 1rem;
 }
 
 .featured-article-card .story-card-thumb img {
   width: 100%;
-  height: auto;
-  max-height: 620px;
-  object-fit: contain;
-  border-radius: 14px;
+  height: 100%;
+  object-fit: cover;
   cursor: zoom-in;
 }
 

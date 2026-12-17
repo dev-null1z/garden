@@ -502,7 +502,7 @@ const ALL_ARTICLES = [
   {
     slug: "thuc-don-fresh-garden-cho-nhung-buoi-ngoi-lai",
     category: "product",
-    cover: "8.5",
+    cover: "11.4",
     title: "Không chỉ có bánh ngọt: Thực đơn Fresh Garden cho những buổi ngồi lại trọn vẹn",
     summary: "Mở rộng danh mục từ bánh tươi nướng mỗi ngày sang bánh mặn, bánh lạnh tráng miệng và đồ uống pha chế theo từng khung giờ.",
     blocks: [
