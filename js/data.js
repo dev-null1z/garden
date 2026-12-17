@@ -283,7 +283,7 @@ const ALL_ARTICLES = [
     title: "Khách hàng mục tiêu Fresh Garden: Hướng đến trải nghiệm không gian hiện đại, trẻ trung",
     summary: "Chân dung nhóm khách hàng trọng tâm 20–35 tuổi, nhóm gia đình 30–45 tuổi và định hướng tối ưu không gian từ nhu cầu thực tế.",
     blocks: [
-      { type: "h2", text: "1. Khách hàng mục tiêu — Trọng tâm trong chiến lược đổi mới không gian" },
+      { type: "h2", text: "1. Khách hàng mục tiêu — Trọng tâm trong chiến lược đổi mới không gian Fresh Garden" },
       {
         type: "p",
         text: "Trong thị trường bánh ngày càng đa dạng, khách hàng không chỉ lựa chọn thương hiệu dựa trên chất lượng sản phẩm mà còn quan tâm đến trải nghiệm tại điểm bán. Một cửa hàng có không gian đẹp, cách trưng bày khoa học và phong cách thiết kế phù hợp có thể tạo thiện cảm, góp phần ảnh hưởng đến quyết định lựa chọn thương hiệu."
@@ -291,7 +291,11 @@ const ALL_ARTICLES = [
       { type: "img", name: "4.1", caption: "Nhóm khách hàng trẻ 20–35 tuổi yêu thích không gian hiện đại" },
       {
         type: "p",
-        text: "Đối với Fresh Garden, chiến lược đổi mới không gian theo hướng hiện đại, trẻ trung và tối giản xuất phát từ việc thấu hiểu khách hàng. Trong đó, nhóm người trẻ từ 20–35 tuổi, đặc biệt là sinh viên, nhân viên văn phòng và người trẻ tại khu vực đô thị, được xác định là nhóm khách hàng trọng tâm cần hướng đến."
+        text: "Đối với Fresh Garden, chiến lược đổi mới không gian theo hướng hiện đại, trẻ trung và tối giản cần xuất phát từ việc thấu hiểu khách hàng. Trong đó, nhóm người trẻ từ 20–35 tuổi, đặc biệt là sinh viên, nhân viên văn phòng và người trẻ đã đi làm tại khu vực đô thị, được xác định là nhóm khách hàng trọng tâm cần hướng đến."
+      },
+      {
+        type: "p",
+        text: "Đây là nhóm người tiêu dùng có nhu cầu mua bánh đa dạng, thường xuyên tiếp xúc với các xu hướng mới và có sự quan tâm nhất định đến tính thẩm mỹ trong trải nghiệm mua sắm."
       },
 
       { type: "h2", text: "2. Chân dung khách hàng mục tiêu của Fresh Garden" },
@@ -299,39 +303,61 @@ const ALL_ARTICLES = [
         type: "p",
         text: "Nhóm khách hàng trẻ tuổi thường có nhịp sống năng động, quan tâm đến sự tiện lợi và có xu hướng lựa chọn những thương hiệu phù hợp với phong cách sống hiện đại. Họ có thể mua bánh để sử dụng hằng ngày, ăn nhẹ tại nơi làm việc, gặp gỡ bạn bè hoặc lựa chọn trong những dịp đặc biệt."
       },
+      {
+        type: "p",
+        text: "Bên cạnh nhu cầu về sản phẩm, nhóm khách hàng này cũng chú trọng đến hình ảnh cửa hàng. Một không gian có thiết kế trẻ trung, màu sắc hài hòa, ánh sáng phù hợp và cách bố trí thông thoáng có thể tạo ấn tượng tích cực ngay từ lần đầu ghé thăm."
+      },
       { type: "img", name: "4.2", caption: "Khách hàng trẻ và gia đình tại điểm bán Fresh Garden" },
       {
         type: "p",
-        text: "Về hành vi tiêu dùng, họ có xu hướng quan tâm đến hình ảnh thương hiệu trên mạng xã hội, tham khảo trải nghiệm của người khác và đánh giá cao những địa điểm có tính thẩm mỹ, thuận tiện khi mua sắm."
+        text: "Về hành vi tiêu dùng, họ có xu hướng quan tâm đến hình ảnh thương hiệu trên mạng xã hội, tham khảo trải nghiệm của người khác và đánh giá cao những địa điểm có tính thẩm mỹ, thuận tiện khi mua sắm. Vì vậy, không gian cửa hàng không chỉ đóng vai trò phục vụ hoạt động bán hàng mà còn là yếu tố góp phần tạo dựng hình ảnh thương hiệu."
       },
       {
         type: "p",
-        text: "Bên cạnh nhóm khách hàng trẻ, Fresh Garden vẫn duy trì sự quan tâm đến nhóm khách hàng từ 30–45 tuổi, đặc biệt là các gia đình và người tiêu dùng có nhu cầu mua bánh phục vụ sinh hoạt, gặp gỡ hoặc những dịp kỷ niệm — những người chú trọng đến chất lượng sản phẩm, sự sạch sẽ, tính tiện lợi và cảm giác thoải mái khi mua sắm."
+        text: "Bên cạnh nhóm khách hàng trẻ, Fresh Garden vẫn cần duy trì sự quan tâm đến nhóm khách hàng từ 30–45 tuổi, đặc biệt là các gia đình và người tiêu dùng có nhu cầu mua bánh phục vụ sinh hoạt, gặp gỡ hoặc những dịp kỷ niệm. Nhóm này thường chú trọng đến chất lượng sản phẩm, sự sạch sẽ, tính tiện lợi và cảm giác thoải mái khi mua sắm."
       },
 
       { type: "h2", text: "3. Khách hàng mong đợi điều gì ở không gian cửa hàng bánh?" },
+      {
+        type: "p",
+        text: "Từ đặc điểm và hành vi tiêu dùng của các nhóm khách hàng, có thể nhận thấy một số nhu cầu nổi bật đối với không gian cửa hàng bánh hiện đại:"
+      },
       { type: "img", name: "4.3", caption: "Trải nghiệm mua sắm thuận tiện và đồng nhất" },
       {
         type: "ul",
         items: [
-          "Tính thẩm mỹ và khả năng nhận diện: Thiết kế đẹp mắt, màu sắc hài hòa và hình ảnh thương hiệu nhất quán.",
-          "Sự thuận tiện trong mua sắm: Bố cục thông thoáng, khu vực trưng bày rõ ràng và lối di chuyển hợp lý.",
-          "Cảm giác thoải mái: Ánh sáng, màu sắc và nội thất tạo môi trường dễ chịu, thân thiện.",
-          "Trải nghiệm thương hiệu đồng nhất: Sự thống nhất giữa website, mạng xã hội và cửa hàng thực tế."
+          "Tính thẩm mỹ và khả năng nhận diện: Khách hàng mong muốn tiếp cận những cửa hàng có thiết kế đẹp mắt, màu sắc hài hòa và hình ảnh thương hiệu nhất quán. Đây cũng là yếu tố giúp Fresh Garden tạo dấu ấn khác biệt trong quá trình khách hàng tiếp xúc với cửa hàng.",
+          "Sự thuận tiện trong mua sắm: Bố cục thông thoáng, khu vực trưng bày rõ ràng và lối di chuyển hợp lý giúp khách hàng dễ dàng quan sát, lựa chọn sản phẩm và hoàn tất quá trình mua hàng.",
+          "Cảm giác thoải mái: Ánh sáng, màu sắc và cách bố trí nội thất cần tạo nên môi trường dễ chịu, thân thiện, phù hợp với nhiều nhóm khách hàng.",
+          "Trải nghiệm thương hiệu đồng nhất: Khách hàng mong đợi hình ảnh thương hiệu trên website, mạng xã hội và tại cửa hàng có sự thống nhất. Điều này giúp tạo cảm giác chuyên nghiệp và tăng khả năng ghi nhớ thương hiệu."
         ]
       },
 
       { type: "h2", text: "4. Định hướng không gian Fresh Garden từ nhu cầu khách hàng" },
       {
         type: "p",
-        text: "Định hướng tái định vị Fresh Garden theo phong cách hiện đại – trẻ trung – tối giản tập trung vào mặt tiền dễ nhận diện, nội thất gọn gàng, màu sắc hài hòa và khu vực trưng bày khoa học, đảm bảo cân bằng giữa tính thẩm mỹ và công năng cho cả người trẻ lẫn khách hàng gia đình."
+        text: "Từ những đặc điểm trên, định hướng tái định vị Fresh Garden theo phong cách hiện đại – trẻ trung – tối giản là hướng tiếp cận có tiềm năng đáp ứng nhu cầu của nhóm khách hàng mục tiêu."
       },
-      { type: "img", name: "4.4", caption: "Không gian cân bằng giữa thẩm mỹ hiện đại và công năng" },
-
-      { type: "h2", text: "Kết luận" },
       {
         type: "p",
-        text: "Thấu hiểu khách hàng mục tiêu là nền tảng quan trọng trong chiến lược tái định vị không gian Fresh Garden. Việc hướng đến nhóm khách hàng trẻ 20–35 tuổi đồng thời duy trì sự phù hợp với gia đình giúp thương hiệu xây dựng một không gian vừa hiện đại, trẻ trung vừa thân thiện và thuận tiện."
+        text: "Không gian mới cần tập trung vào thiết kế mặt tiền dễ nhận diện, nội thất gọn gàng, màu sắc hài hòa và khu vực trưng bày sản phẩm khoa học. Các chi tiết trang trí nên được lựa chọn có chủ đích nhằm tạo điểm nhấn mà không làm mất đi sự thông thoáng của tổng thể."
+      },
+      { type: "img", name: "4.4", caption: "Không gian cân bằng giữa thẩm mỹ hiện đại và công năng" },
+      {
+        type: "p",
+        text: "Đặc biệt, việc đổi mới không gian cần đảm bảo sự cân bằng giữa tính thẩm mỹ và công năng. Một cửa hàng hiện đại không chỉ thu hút khách hàng trẻ mà còn phải tạo cảm giác gần gũi, thuận tiện cho những khách hàng trưởng thành và gia đình."
+      },
+      {
+        type: "p",
+        text: "Qua đó, Fresh Garden có thể từng bước xây dựng hình ảnh thương hiệu trẻ trung hơn, cải thiện trải nghiệm mua sắm và tạo sự kết nối với khách hàng thông qua không gian cửa hàng."
+      },
+      {
+        type: "p",
+        text: "Thấu hiểu khách hàng mục tiêu là nền tảng quan trọng trong chiến lược tái định vị không gian Fresh Garden. Việc hướng đến nhóm khách hàng trẻ từ 20–35 tuổi, đồng thời duy trì sự phù hợp với khách hàng gia đình và người tiêu dùng trưởng thành, giúp thương hiệu có cơ sở xây dựng một không gian vừa hiện đại, trẻ trung vừa thân thiện và thuận tiện."
+      },
+      {
+        type: "p",
+        text: "Fresh Garden hướng đến không chỉ là nơi khách hàng lựa chọn những sản phẩm bánh yêu thích mà còn là không gian mua sắm hiện đại, nơi trải nghiệm và hình ảnh thương hiệu được kết nối một cách hài hòa."
       }
     ]
   },
