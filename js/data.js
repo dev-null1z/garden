@@ -404,7 +404,7 @@ const ALL_ARTICLES = [
   {
     slug: "khong-gian-ben-ngoai-cua-hang",
     category: "space",
-    cover: "6.1",
+    cover: "hero-store",
     title: "Fresh Garden tái định vị: Diện mạo mới tươi sáng và hiện đại ngay từ góc phố",
     summary: "Mặt tiền mỗi cửa hàng trở thành điểm chạm thị giác ấn tượng, gọn gàng, sáng sủa và gần gũi ngay giữa phố thị.",
     blocks: [
@@ -412,7 +412,7 @@ const ALL_ARTICLES = [
         type: "p",
         text: "Sau bước chuyển mình trong chiến lược tái định vị thương hiệu, Fresh Garden mang đến một luồng gió mới đầy sức sống cho hệ thống cửa hàng. Không chỉ đổi mới ở sản phẩm hay không gian thưởng thức bên trong, mặt tiền mỗi cửa hàng giờ đây trở thành điểm chạm thị giác ấn tượng, mời gọi khách hàng dừng chân giữa nhịp sống hối hả của thành phố."
       },
-      { type: "img", name: "6.1", caption: "Infographic không gian bên ngoài cửa hàng Fresh Garden" },
+      { type: "img", name: "hero-store", caption: "Diện mạo bên ngoài cửa hàng Fresh Garden tươi sáng và hiện đại" },
       {
         type: "p",
         text: "Với tinh thần trẻ trung và tối giản, diện mạo bên ngoài của Fresh Garden dễ dàng thu hút ánh nhìn của người qua đường. Thay vì sự cầu kỳ, thương hiệu lựa chọn cách thể hiện gọn gàng, sáng sủa và đồng bộ, giúp hình ảnh cửa hàng trở nên nổi bật mà vẫn giữ được nét tinh tế, gần gũi vốn có."
@@ -421,6 +421,7 @@ const ALL_ARTICLES = [
         type: "p",
         text: "Ngay khi bước lại gần, thực khách có thể cảm nhận rõ sự cởi mở và thân thiện. Ánh sáng tự nhiên chan hòa cùng mảng xanh tươi mát xung quanh tạo nên một tổng thể dễ chịu, xua tan cảm giác ngột ngạt của phố thị. Tùy vào từng thời điểm trong năm, không gian lại khoác lên mình những nét chấm phá sinh động theo mùa, mang đến sự hào hứng mỗi khi ghé thăm."
       },
+      { type: "img", name: "6.1", caption: "Infographic không gian bên ngoài cửa hàng Fresh Garden" },
       {
         type: "p",
         text: "Sự thay đổi lần này cho thấy nỗ lực của Fresh Garden trong việc nâng cao trải nghiệm khách hàng ngay từ giây phút đầu tiên. Dù bạn chỉ tạt qua mua nhanh một chiếc bánh cho buổi sáng bận rộn hay tìm kiếm một món quà ngọt ngào dịp cuối tuần, diện mạo mới của cửa hàng luôn sẵn sàng mang đến cảm giác thoải mái và hài lòng."
