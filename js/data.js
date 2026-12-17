@@ -16,82 +16,79 @@ const CATEGORY_META = {
 
 const HOME_STORY_DATA = {
   kicker: "Hành trình thương hiệu",
-  title: "Fresh Garden Tái Định Vị Thương Hiệu: Bước Chuyển Mình Từ Cổ Điển Đến Phong Cách Sống Trẻ Trung, Hiện Đại",
+  title: "Fresh Garden Tái Định Vị Thương Hiệu: Bước Chuyển Mình Từ Cổ Điển Đến Hiện Đại",
   intros: [
-    "Sau hơn 15 năm gắn liền với hình ảnh quen thuộc của một thương hiệu bánh tươi truyền thống, Fresh Garden đã chính thức bước vào một chương mới với màn lột xác toàn diện về logo và hệ thống nhận diện thương hiệu. Không đơn thuần là một sự thay đổi về mặt thị giác, đợt đổi mới này phản ánh một chiến lược thương hiệu sắc bén nhằm thích ứng với thị hiếu của thế hệ khách hàng trẻ và tái khẳng định tầm nhìn dài hạn trên thị trường F&B Việt Nam.",
-    "Trong định hướng tái định vị, Fresh Garden hướng đến việc làm mới không gian cửa hàng theo phong cách trẻ trung, hiện đại và gần gũi hơn. Sự thay đổi không chỉ nằm ở cách bài trí nội thất mà còn ở màu sắc, ánh sáng, cách trưng bày sản phẩm và trải nghiệm tương tác của khách hàng."
+    "Sau hơn 15 năm gắn liền với hình ảnh tiệm bánh tươi truyền thống, Fresh Garden tái định vị thương hiệu với màn “lột xác” toàn diện về logo và hệ thống nhận diện. Không đơn thuần là sự thay đổi về mặt thị giác, đợt đổi mới này phản ánh chiến lược dài hạn nhằm thích ứng với thị hiếu khách hàng trẻ và khẳng định vị thế vững chắc trên thị trường F&B Việt Nam."
   ],
   chapters: [
     {
-      badge: "Giai đoạn 01 · Cuối năm 2010",
-      title: "1. Khởi Đầu & Nền Tảng Khai Sinh (Cuối năm 2010)",
+      badge: "1.1 · Khởi nguồn",
+      title: "1.1. Khởi nguồn với cam kết “Bánh tươi mỗi ngày”",
       paragraphs: [
-        "Thời điểm thành lập: Fresh Garden chính thức ra đời vào tháng 12/2010, thuộc quản lý của Công ty TNHH PHD.",
-        "Triết lý ban đầu: Thương hiệu được khởi dựng với lời cam kết cốt lõi: “Bánh tươi mỗi ngày”. Trong bối cảnh thị trường bánh lúc bấy giờ chủ yếu là các cửa hàng nhỏ lẻ hoặc các chuỗi bánh công nghiệp đóng gói sẵn, Fresh Garden chọn lối đi riêng khi tập trung vào bánh làm mới trong ngày, sử dụng nguyên liệu chất lượng cao (như kem Anchor, Meiji, sốt Ý...).",
-        "Sản phẩm chủ lực ban đầu: Giai đoạn này, hãng tập trung mạnh vào hai dòng chính là bánh kem sinh nhật/sự kiện và bánh mì tươi dinh dưỡng phục vụ bữa sáng hoặc bữa phụ cho các gia đình đô thị."
+        "Trước khi bước vào giai đoạn chuyển mình mạnh mẽ, Fresh Garden đã xây dựng được nền tảng vững chắc suốt hơn một thập kỷ qua.",
+        "Fresh Garden chính thức ra đời vào tháng 12/2010, trực thuộc Công ty TNHH PHD. Trong bối cảnh thị trường bánh lúc bấy giờ chủ yếu là các cửa hàng nhỏ lẻ hoặc bánh công nghiệp đóng gói sẵn, Fresh Garden chọn lối đi riêng khi tập trung vào bánh làm mới trong ngày với nguyên liệu chất lượng cao như kem Anchor, Meiji và sốt Ý.",
+        "Ở giai đoạn đầu, thương hiệu tập trung mạnh vào hai dòng sản phẩm chủ lực: bánh kem sinh nhật/sự kiện và bánh mì tươi dinh dưỡng phục vụ bữa sáng, bữa phụ cho các gia đình đô thị."
       ],
       image: "1.1",
-      caption: "Cửa hàng Fresh Garden tại Hà Nội (Sưu tầm)"
+      caption: "Cửa hàng bánh tại Hà Nội (Sưu tầm)"
     },
     {
-      badge: "Giai đoạn 02 · 2011 – 2020",
-      title: "2. Giai Đoạn Mở Rộng & Trở Thành “Thương Hiệu Bánh Quốc Dân” (2011 - 2020)",
+      badge: "1.2 · Mở rộng",
+      title: "1.2. Mở rộng quy mô và đa dạng hóa sản phẩm",
       paragraphs: [
-        "Phủ sóng quy mô: Từ một vài cửa hàng ban đầu tại Hà Nội, Fresh Garden nhanh chóng mở rộng mạng lưới ra khắp các quận nội thành và tiến ra các tỉnh thành phía Bắc, chuỗi hiện đạt mốc hơn 100 cửa hàng và điểm bán.",
-        "Xây dựng niềm tin: Hãng đầu tư nhà xưởng khép kín, tiêu chuẩn vệ sinh nghiêm ngặt và quy trình sản xuất chuyên nghiệp. Mức giá hợp lý, mẫu mã đa dạng kết hợp độ ngọt dịu vừa phải giúp Fresh Garden trở thành thương hiệu “quen mặt” đối với khối văn phòng, học sinh - sinh viên và các gia đình.",
-        "Đa dạng hóa danh mục sản phẩm: Không dừng lại ở bánh truyền thống, Fresh Garden liên tục cập nhật xu hướng bánh Á - Âu (bánh mì nướng, bánh cuộn chuẩn Nhật, bánh mousse, bánh mì kẹp tiện lợi...)."
+        "Từ vài cửa hàng đầu tiên tại Hà Nội, Fresh Garden nhanh chóng mở rộng mạng lưới ra khắp các quận nội thành và nhiều tỉnh thành phía Bắc, cán mốc hơn 100 cửa hàng cùng điểm bán.",
+        "Nhờ đầu tư nhà xưởng khép kín, quy trình sản xuất chuyên nghiệp và tiêu chuẩn vệ sinh nghiêm ngặt, thương hiệu nhanh chóng trở thành cái tên quen thuộc với giới văn phòng, học sinh – sinh viên và các gia đình. Bên cạnh các dòng bánh truyền thống có độ ngọt dịu vừa phải, Fresh Garden liên tục cập nhật xu hướng bánh Á – Âu như bánh cuộn chuẩn Nhật, bánh mousse hay bánh mì kẹp tiện lợi."
       ],
       image: "1.2",
-      caption: "Cửa hàng Fresh Garden tại Hà Nội (Sưu tầm)"
+      caption: "Mở rộng hơn 100 cửa hàng và điểm bán"
     },
     {
-      badge: "Giai đoạn 03 · 2021 – Nay",
-      title: "3. Giai Đoạn Chuyển Mình: Từ Chuỗi Tiệm Bánh Sang “Bánh & Cà Phê” (2021 - Nay)",
+      badge: "1.3 · Chuyển dịch",
+      title: "1.3. Chuyển dịch sang mô hình “Bánh & Cà Phê”",
       paragraphs: [
-        "Mô hình kết hợp (Hybrid Model): Để bắt kịp nhịp sống hiện đại, Fresh Garden bắt đầu thử nghiệm và nhân rộng mô hình “Fresh Garden - Bánh và Cà phê”. Khách hàng không chỉ đến mua bánh mang về mà còn có thể ngồi lại thưởng thức cà phê, trà cùng bánh tươi.",
-        "Giai đoạn tái cấu trúc và lột xác nhận diện: Sau hành trình hơn 12–15 năm phát triển, thương hiệu nhận thấy mô hình cũ (khung logo vuông góc cạnh, màu xanh lá - nâu) đã hoàn thành tốt sứ mệnh khẳng định sự “tự nhiên/tươi sạch” nhưng lại bắt đầu có phần già dặn so với tệp khách hàng Gen Z năng động.",
-        "Chiến lược hiện tại: Đợt thay đổi logo và diện mạo nhận diện vừa qua là nét gạch nối quan trọng trong lịch sử của hãng: bảo tồn di sản chất lượng “bánh tươi” nhưng khoác lên mình tinh thần hiện đại, tinh tế và gần gũi hơn với giới trẻ."
+        "Để bắt kịp nhịp sống năng động, hãng đã thử nghiệm và nhân rộng mô hình Fresh Garden – Bánh và Cà phê. Khách hàng không chỉ ghé mua mang đi mà còn có thể ngồi lại thưởng thức cà phê, trà cùng bánh tươi.",
+        "Tuy nhiên, sau hơn 12 năm vận hành, diện mạo cũ vốn gắn liền với sự “tự nhiên, tươi sạch” dần trở nên già dặn so với tệp khách hàng Gen Z. Đó chính là lý do thúc đẩy màn thay đổi nhận diện mang tính bước ngoặt của thương hiệu."
       ],
       image: "1.3",
-      caption: "Mô hình kết hợp Bánh & Cà Phê hiện đại"
+      caption: "Mô hình kết hợp Bánh và Cà phê hiện đại"
     },
     {
-      badge: "Phần 04 · Ý nghĩa",
-      title: "4. Ý Nghĩa Lịch Sử Đối Với Chiến Lược Tái Định Vị",
+      badge: "Mục 02 · Chiến lược",
+      title: "2. Ý nghĩa chiến lược đằng sau đợt tái định vị thương hiệu",
       paragraphs: [
-        "Di sản (Heritage): Lịch sử hơn 15 năm giúp Fresh Garden có một cái gốc rất vững về chất lượng sản phẩm, tệp khách hàng trung thành và hệ thống vận hành. Đây là điều mà các thương hiệu F&B mới nổi khó có được ngay.",
-        "Thách thức của di sản: Điểm yếu của các thương hiệu lâu năm là nguy cơ bị coi là “cũ kỹ” hoặc “dành cho lứa tuổi phụ huynh”.",
-        "Tầm quan trọng của bước chuyển: Việc đổi logo chính là cách Fresh Garden “làm mới bản thân” trên nền tảng di sản sẵn có — chứng minh rằng một thương hiệu 15 tuổi vẫn đủ sức bật, sự sáng tạo và tính thời thượng để cạnh tranh sòng phẳng với các chuỗi F&B trẻ trung trên thị trường hiện nay."
+        "Hơn 15 năm hoạt động mang lại cho Fresh Garden ba lợi thế lớn mà các chuỗi F&B mới nổi khó có được: chất lượng sản phẩm ổn định, tệp khách hàng trung thành và hệ thống vận hành bài bản.",
+        "Dẫu vậy, tuổi đời dài cũng đi kèm nguy cơ bị gắn mác “cũ kỹ”. Việc Fresh Garden tái định vị thương hiệu là bước đi thông minh để làm mới bản thân trên nền tảng di sản sẵn có — chứng minh rằng một thương hiệu 15 tuổi vẫn đủ sức bật, sự sáng tạo và tính thời thượng để cạnh tranh sòng phẳng với các chuỗi F&B trẻ trung hiện nay."
       ],
       image: "1.4",
-      caption: "Bước chuyển mình trên nền tảng di sản hơn 15 năm"
+      caption: "Làm mới bản thân trên nền tảng di sản hơn 15 năm"
     },
     {
-      badge: "Phần 05 · Nhận diện",
-      title: "5. Giải Mã Sự Thay Đổi Nhận Diện Thương Hiệu Mới",
+      badge: "Mục 03 · Nhận diện mới",
+      title: "3. Giải mã bộ nhận diện thương hiệu mới của Fresh Garden",
       paragraphs: [
-        "Thiết kế Logo tối giản và mềm mại: Biểu tượng khung vuông chữ “FG” góc cạnh của giai đoạn trước đã được gỡ bỏ hoàn toàn. Thay vào đó là font chữ viết thường bo tròn, mang lại cảm giác thân thiện, nhẹ nhàng và thanh lịch hơn. Điểm nhấn đắt giá nhất nằm ở chữ “i” trong cụm từ freshgarden được cách điệu tinh tế thành hình chiếc lá mầm màu cam hồng rực rỡ, tượng trưng cho sự sinh sôi, tươi mới và năng lượng tích cực.",
-        "Hệ thống màu sắc hiện đại: Thương hiệu đã tạm biệt tông màu xanh lá - nâu truyền thống để chuyển sang sắc xanh dương sẫm kết hợp chữ trắng làm chủ đạo, kết hợp linh hoạt cùng sắc xanh mint (xanh bạc hà) rạng rỡ tại các không gian cửa hàng. Sự phối màu này giúp nâng tầm cảm giác sang trọng, sạch sẽ và bắt kịp xu hướng thẩm mỹ của giới trẻ.",
-        "Không gian trải nghiệm (Retail Experience): Các cửa hàng mang diện mạo mới được thiết kế theo hướng tối giản, trẻ trung và tối ưu hóa không gian thưởng thức tại chỗ, biến tiệm bánh không chỉ là nơi mua mang đi (take-away) mà còn là chốn dừng chân lý tưởng để hẹn hò, làm việc."
+        "Logo tinh gọn và giàu năng lượng: Biểu tượng khung vuông chữ “FG” góc cạnh trước đây được gỡ bỏ hoàn toàn, thay bằng phông chữ viết thường bo tròn thân thiện và thanh lịch hơn. Điểm nhấn đắt giá nằm ở chữ “f” trong cụm từ freshgarden, được cách điệu thành hình chiếc lá mầm màu cam hồng rực rỡ — tượng trưng cho sự sinh sôi, tươi mới và năng lượng tích cực.",
+        "Bảng màu hiện đại, bắt mắt: Tạm biệt tông xanh lá – nâu truyền thống, thương hiệu chuyển sang sắc xanh dương sẫm kết hợp chữ trắng làm chủ đạo, điểm xuyết cùng tông xanh mint (xanh bạc hà) rạng rỡ. Cách phối màu này nâng tầm cảm giác sang trọng, sạch sẽ và bắt kịp gu thẩm mỹ của giới trẻ.",
+        "Tối ưu không gian trải nghiệm tại chỗ: Cửa hàng được thiết kế theo hướng tối giản, trẻ trung với ánh sáng và cách bài trí sản phẩm mở. Không gian mới biến tiệm bánh từ điểm mua mang đi (take-away) thuần túy thành chốn dừng chân lý tưởng để gặp gỡ bạn bè, hẹn hò và làm việc."
       ],
       image: "1.5",
-      caption: "Logo và hệ thống màu sắc nhận diện mới"
+      caption: "Logo và bảng màu nhận diện mới của Fresh Garden"
     },
     {
-      badge: "Phần 06 · Định vị",
-      title: "6. Định Vị Thương Hiệu: Giữ Vững Giá Trị Cốt Lõi Trong Diện Mạo Mới",
+      badge: "Mục 04 · Giá trị cốt lõi",
+      title: "4. Giữ vững giá trị cốt lõi trong diện mạo mới",
       paragraphs: [
-        "Slogan bất biến: Thông điệp “Bánh tươi mỗi ngày” vẫn tiếp tục được duy trì và khẳng định, là lời cam kết về chất lượng sản phẩm, độ tươi ngon và an toàn vệ sinh thực phẩm đối với sức khỏe người tiêu dùng.",
-        "Sự giao thoa giữa “Cũ” và “Mới”: Thay vì xóa nhòa hoàn toàn quá khứ, Fresh Garden chọn cách làm mới bản thân. Sự chuyển đổi này giống như một lời khẳng định: Thương hiệu không cũ đi, mà đang lớn lên cùng thế hệ khách hàng của mình — trưởng thành hơn, hiện đại hơn nhưng vẫn giữ trọn sự tận tâm từ những mẻ bánh đầu tiên."
+        "Dù thay đổi mạnh mẽ về hình thức bên ngoài, chiến lược định vị của Fresh Garden vẫn giữ nguyên kim chỉ nam suốt hơn một thập kỷ qua.",
+        "Kiên định với thông điệp “Bánh tươi mỗi ngày”. Đây vẫn là lời cam kết cao nhất về chất lượng sản phẩm, độ tươi ngon và an toàn vệ sinh thực phẩm đối với sức khỏe người tiêu dùng. Thay vì phủ nhận quá khứ, Fresh Garden chọn cách kế thừa và làm mới. Sự chuyển mình này giống như lời khẳng định: thương hiệu không cũ đi mà đang lớn lên cùng thế hệ khách hàng — trưởng thành hơn, hiện đại hơn nhưng vẫn giữ trọn sự tận tâm từ những mẻ bánh đầu tiên."
       ],
       image: "1.6",
-      caption: "Giữ vững giá trị Bánh tươi mỗi ngày trong không gian mới"
+      caption: "Giữ trọn thông điệp Bánh tươi mỗi ngày trong không gian mới"
     }
   ],
   conclusion: {
+    title: "Kết luận",
     paragraphs: [
-      "Màn “thay áo” của Fresh Garden không chỉ là một chiến dịch tiếp thị bề nổi, mà là một bước chuyển mình mang tính chiến lược dài hạn. Bằng việc khéo léo kết hợp giữa di sản thương hiệu (“Bánh tươi mỗi ngày”) và hơi thở đương đại trong thiết kế, Fresh Garden đang từng bước củng cố vững chắc vị thế của mình, sẵn sàng chinh phục trái tim của thế hệ khách hàng mới trong giai đoạn phát triển tiếp theo.",
-      "Không gian cửa hàng là một trong những yếu tố góp phần tạo nên trải nghiệm và nhận diện thương hiệu Fresh Garden. Không chỉ là nơi khách hàng đến mua bánh, cửa hàng còn có tiềm năng trở thành điểm dừng chân để thưởng thức đồ uống, gặp gỡ bạn bè và tận hưởng những khoảnh khắc thư giãn."
+      "Màn “thay áo” của Fresh Garden không chỉ là một chiến dịch tiếp thị bề nổi, mà là bước chuyển mình mang tính chiến lược dài hạn. Bằng cách kết hợp khéo léo giữa di sản “Bánh tươi mỗi ngày” và hơi thở đương đại trong thiết kế lẫn không gian trải nghiệm, Fresh Garden đang củng cố vững chắc vị thế trên thị trường, sẵn sàng chinh phục thế hệ khách hàng mới.",
+      "Bạn ấn tượng nhất với thay đổi nào trong diện mạo mới của Fresh Garden? Hãy ghé cửa hàng gần nhất để trải nghiệm không gian hiện đại và thưởng thức những mẻ bánh tươi mỗi ngày!"
     ]
   }
 };
