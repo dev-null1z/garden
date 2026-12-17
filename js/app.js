@@ -781,8 +781,9 @@
     }
 
     document.addEventListener("click", function (e) {
-      const targetImg = e.target.closest(".article-figure img, .menu-item-thumb img, .quiz-result-img");
+      const targetImg = e.target.closest(".article-figure img, .menu-item-thumb img, .quiz-result-img, .featured-article-card .story-card-thumb img");
       if (!targetImg) return;
+      e.stopPropagation();
       const fig = targetImg.closest("figure");
       const capEl = fig ? fig.querySelector("figcaption") : null;
       const caption = capEl ? capEl.textContent : targetImg.alt;
