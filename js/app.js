@@ -757,6 +757,46 @@
     });
   }
 
+  /* ---------- Lightbox Bấm Xem Toàn Ảnh ---------- */
+  function initLightbox() {
+    const modal = document.getElementById("img-lightbox");
+    const modalImg = document.getElementById("lightbox-img");
+    const modalCap = document.getElementById("lightbox-caption");
+    const closeBtn = document.getElementById("lightbox-close");
+    if (!modal || !modalImg) return;
+
+    function openLightbox(src, caption) {
+      modalImg.src = src;
+      modalImg.alt = caption || "";
+      if (modalCap) modalCap.textContent = caption || "";
+      modal.hidden = false;
+      document.body.style.overflow = "hidden";
+    }
+
+    function closeLightbox() {
+      modal.hidden = true;
+      modalImg.src = "";
+      document.body.style.overflow = "";
+    }
+
+    document.addEventListener("click", function (e) {
+      const targetImg = e.target.closest(".article-figure img, .menu-item-thumb img, .quiz-result-img");
+      if (!targetImg) return;
+      const fig = targetImg.closest("figure");
+      const capEl = fig ? fig.querySelector("figcaption") : null;
+      const caption = capEl ? capEl.textContent : targetImg.alt;
+      openLightbox(targetImg.currentSrc || targetImg.src, caption);
+    });
+
+    if (closeBtn) closeBtn.addEventListener("click", closeLightbox);
+    modal.addEventListener("click", function (e) {
+      if (e.target === modal) closeLightbox();
+    });
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape" && !modal.hidden) closeLightbox();
+    });
+  }
+
   /* ---------- Khởi Tạo ---------- */
   window.addEventListener("hashchange", handleHashChange);
   renderHomeStory();
@@ -765,5 +805,6 @@
   initFlavorQuiz();
   renderProductMenu();
   initSpaceVideo();
+  initLightbox();
   handleHashChange();
 })();
