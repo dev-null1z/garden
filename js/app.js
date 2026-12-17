@@ -418,6 +418,7 @@
 
     closeMobileMenu();
     window.scrollTo({ top: 0, behavior: "smooth" });
+    refreshScrollReveal();
   }
 
   function navigateTo(route) {
@@ -797,6 +798,74 @@
     });
   }
 
+  /* ---------- Hiệu Ứng Cuộn Trang, Thanh Tiến Trình & Nút Lên Đầu Trang ---------- */
+  let revealObserver = null;
+
+  function refreshScrollReveal() {
+    const targets = document.querySelectorAll(
+      ".page-view.active .highlight-card, " +
+      ".page-view.active .story-chapter, " +
+      ".page-view.active .story-conclusion, " +
+      ".page-view.active .story-card, " +
+      ".page-view.active .featured-article-card, " +
+      ".page-view.active .space-section-card, " +
+      ".page-view.active .menu-item-card, " +
+      ".page-view.active .moment-card, " +
+      ".page-view.active .flavor-quiz-section, " +
+      ".page-view.active .quote-banner, " +
+      ".page-view.active .contact-box"
+    );
+
+    if (!("IntersectionObserver" in window)) {
+      targets.forEach((el) => el.classList.add("is-visible"));
+      return;
+    }
+
+    if (revealObserver) revealObserver.disconnect();
+    revealObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            revealObserver.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.08, rootMargin: "0px 0px -24px 0px" }
+    );
+
+    targets.forEach((el, idx) => {
+      el.classList.add("reveal-item");
+      el.style.transitionDelay = Math.min((idx % 4) * 60, 180) + "ms";
+      revealObserver.observe(el);
+    });
+  }
+
+  function initScrollEffects() {
+    const bar = document.getElementById("scroll-progress");
+    const topBtn = document.getElementById("back-to-top");
+
+    function onScroll() {
+      const scrollTop = window.scrollY || document.documentElement.scrollTop || 0;
+      const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+      if (bar) {
+        const pct = docHeight > 0 ? Math.min(100, Math.max(0, (scrollTop / docHeight) * 100)) : 0;
+        bar.style.width = pct.toFixed(2) + "%";
+      }
+      if (topBtn) {
+        topBtn.classList.toggle("visible", scrollTop > 320);
+      }
+    }
+
+    window.addEventListener("scroll", onScroll, { passive: true });
+    if (topBtn) {
+      topBtn.addEventListener("click", function () {
+        window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+    }
+    onScroll();
+  }
+
   /* ---------- Khởi Tạo ---------- */
   window.addEventListener("hashchange", handleHashChange);
   renderHomeStory();
@@ -806,5 +875,6 @@
   renderProductMenu();
   initSpaceVideo();
   initLightbox();
+  initScrollEffects();
   handleHashChange();
 })();

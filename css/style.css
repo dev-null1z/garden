@@ -108,6 +108,12 @@ img {
   margin-top: -6px;
   margin-left: -1px;
   flex-shrink: 0;
+  transform-origin: bottom left;
+  transition: transform 0.35s ease;
+}
+
+.brand:hover .fg-leaves {
+  transform: rotate(-8deg) scale(1.08);
 }
 
 .nav-links {
@@ -1485,6 +1491,109 @@ img {
   font-size: 0.92rem;
   text-align: center;
   max-width: 720px;
+}
+
+/* ---------- Scroll Progress & Back to Top ---------- */
+.scroll-progress {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 3px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--mint) 0%, var(--coral) 100%);
+  z-index: 200;
+  transition: width 0.08s linear;
+  pointer-events: none;
+}
+
+.back-to-top {
+  position: fixed;
+  right: 1.35rem;
+  bottom: 1.5rem;
+  width: 44px;
+  height: 44px;
+  border-radius: 999px;
+  border: 1px solid var(--line);
+  background: var(--navy);
+  color: #fff;
+  font-size: 1.1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: var(--shadow-md);
+  z-index: 150;
+  opacity: 0;
+  transform: translateY(12px);
+  pointer-events: none;
+  transition: opacity 0.25s ease, transform 0.25s ease, background 0.2s ease;
+}
+
+.back-to-top.visible {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.back-to-top:hover {
+  background: var(--coral);
+  transform: translateY(-2px);
+}
+
+/* ---------- Scroll Reveal & Hero Entrance Animations ---------- */
+.hero-copy {
+  animation: slideUpFade 0.55s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.hero-panel {
+  animation: slideUpFade 0.65s cubic-bezier(0.22, 1, 0.36, 1) 0.1s both;
+}
+
+@keyframes slideUpFade {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.reveal-item {
+  opacity: 0;
+  transform: translateY(22px);
+  transition: opacity 0.5s cubic-bezier(0.22, 1, 0.36, 1), transform 0.5s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-item.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.lightbox-figure img {
+  animation: lightboxZoom 0.22s cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+@keyframes lightboxZoom {
+  from {
+    opacity: 0;
+    transform: scale(0.94);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-copy,
+  .hero-panel,
+  .reveal-item,
+  .lightbox-figure img {
+    animation: none !important;
+    transition: none !important;
+    opacity: 1 !important;
+    transform: none !important;
+  }
 }
 
 /* ---------- Responsive Breakpoints ---------- */
