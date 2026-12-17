@@ -364,7 +364,7 @@ const ALL_ARTICLES = [
   {
     slug: "tu-tiem-banh-mua-mang-di-den-diem-hen-ngoi-lai",
     category: "space",
-    cover: "9.1",
+    cover: "9.3",
     title: "Fresh Garden diện mạo mới: Từ tiệm bánh mua mang đi đến điểm hẹn ngồi lại thoải mái",
     summary: "Chuyển dịch từ mô hình mua mang đi sang không gian cân bằng giữa quầy bánh mở và khu vực bàn ghế thư giãn.",
     blocks: [
@@ -389,7 +389,6 @@ const ALL_ARTICLES = [
           "Khu vực bàn ghế thư giãn: Tiện nghi, thoáng đãng để khách hàng dừng chân nghỉ ngơi, trò chuyện."
         ]
       },
-      { type: "img", name: "9.3", caption: "Cấu trúc không gian mở rộng khu vực ngồi lại" },
       { type: "h2", text: "Không chỉ là tiệm bánh, mà là điểm hẹn trải nghiệm" },
       {
         type: "p",
@@ -459,11 +458,10 @@ const ALL_ARTICLES = [
   {
     slug: "mot-dien-mao-moi-nhung-gia-tri-than-quen",
     category: "space",
-    cover: "9.1",
+    cover: "9.2",
     title: "Fresh Garden — Một diện mạo mới, những giá trị thân quen",
     summary: "Sắc xanh mới, không gian nơi trải nghiệm được bắt đầu và diện mạo thay đổi nhưng hương vị vẫn vẹn nguyên.",
     blocks: [
-      { type: "img", name: "9.1", caption: "Toàn cảnh cửa hàng Fresh Garden sau khi thay đổi nhận diện" },
       {
         type: "p",
         text: "Một tiệm bánh để lại ấn tượng không chỉ bởi hương vị sản phẩm mà còn bởi cảm giác khi khách hàng bước vào cửa hàng. Đó có thể là mùi bánh thơm mới ra lò, những chiếc bánh được trưng bày đẹp mắt hay một không gian khiến người ta muốn nán lại lâu hơn. Với Fresh Garden, không gian cũng là một phần trong câu chuyện xây dựng thương hiệu ấy."
@@ -503,7 +501,7 @@ const ALL_ARTICLES = [
   {
     slug: "thuc-don-fresh-garden-cho-nhung-buoi-ngoi-lai",
     category: "product",
-    cover: "9.4",
+    cover: "11.4",
     title: "Không chỉ có bánh ngọt: Thực đơn Fresh Garden cho những buổi ngồi lại trọn vẹn",
     summary: "Mở rộng danh mục từ bánh tươi nướng mỗi ngày sang bánh mặn, bánh lạnh tráng miệng và đồ uống pha chế theo từng khung giờ.",
     blocks: [
@@ -519,7 +517,7 @@ const ALL_ARTICLES = [
         type: "p",
         text: "Khám phá chi tiết thực đơn và gợi ý ghép món cho từng khung giờ tại Fresh Garden ngay dưới đây:"
       },
-      { type: "img", name: "9.4", caption: "Các dòng bánh và sản phẩm đa dạng tại Fresh Garden" },
+      { type: "img", name: "11.4", caption: "Các dòng bánh và đồ uống đa dạng tại Fresh Garden" },
       {
         type: "p",
         text: "Sự mở rộng về thực đơn cho thấy bước đi tính toán kỹ lưỡng của Fresh Garden trong chiến dịch tái định vị lần này. Khi chiếc bánh tươi quen thuộc được đặt cạnh một ly trà mát và một chỗ ngồi dễ chịu, trải nghiệm tại cửa hàng không còn chỉ là hành động mua sắm đơn thuần, mà trở thành một thói quen thưởng thức trọn vẹn mỗi ngày."
