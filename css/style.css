@@ -1029,6 +1029,11 @@ img {
   margin-bottom: 2rem;
 }
 
+.video-slot-below {
+  margin-top: 2rem;
+  margin-bottom: 0;
+}
+
 .video-slot-label {
   font-size: 0.84rem;
   font-weight: 700;
